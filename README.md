@@ -54,7 +54,7 @@ There's also client work whose code stays private: a retail POS, a store e-comme
 
 <img src="https://img.shields.io/badge/05-Experience-14161C?style=flat-square&labelColor=FF8A3D" alt="05 Experience" height="22">
 
-- **Ultatel** — Full Stack Engineer · full-time, Alexandria · Mar 2024 to now<br><sub>The SSO layer in front of a cloud call-centre platform: sign-in, sessions, tokens and access checks. Real-time meeting features on WebRTC.</sub>
+- **Ultatel** — Full Stack Engineer · full-time, Alexandria · Apr 2024 to now<br><sub>The SSO layer in front of a cloud call-centre platform: sign-in, sessions, tokens and access checks. Real-time meeting features on WebRTC.</sub>
 - **Code Clinic** — Software Engineer, founding team · part-time · Mar 2019 to Dec 2025<br><sub>Four desktop and web apps with JavaFX, Node.js, PostgreSQL and SQLite, including restaurant and retail management systems.</sub>
 - **Al Mal Newspaper** — Frontend Web Developer · freelance · May 2025 to Aug 2025<br><sub>Bug fixing and performance work, plus a server migration.</sub>
 - **Taiseer** — Frontend Web Developer · freelance · May 2024 to May 2025<br><sub>Admin panel features, usability and performance, and API optimisation.</sub>
