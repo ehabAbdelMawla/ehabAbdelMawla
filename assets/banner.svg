@@ -28,7 +28,7 @@
   <rect width="1200" height="210" fill="url(#ember)"/>
   <rect x="0" y="207" width="1200" height="3" fill="url(#rule)"/>
 
-  <rect x="596.0" y="40" width="8" height="8" fill="#FF7A45"/>
+  <rect x="580.0" y="42" width="40" height="3" fill="#FF7A45"/>
   <text class="name" x="50%" y="116" text-anchor="middle">Ehab Abdel Mawla</text>
   <text class="line" x="50%" y="157" text-anchor="middle">Full Stack Developer · Node.js · NestJS · TypeScript · React · Angular · PostgreSQL</text>
 </svg>
