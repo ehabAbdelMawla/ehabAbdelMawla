@@ -79,7 +79,7 @@ Client work — retail and restaurant management systems, an e-commerce storefro
 
 ## 🗂️ Experience
 
-- **Ultatel** · Full Stack Engineer · full-time · Apr 2024 to now
+- **Ultatel** · Full Stack Engineer · full-time · Mar 2024 to now
 - **Code Clinic** · Software Engineer (Founding Team) · part-time · Mar 2019 to Dec 2025 — ran alongside the full-time roles below
 - **Al Mal Newspaper** · Frontend Web Developer · freelance · May 2025 to Aug 2025
 - **Taiseer** · Frontend Web Developer · freelance · May 2024 to May 2025
