@@ -30,7 +30,7 @@ On a cloud call-center platform I built the SSO layer in front of the product: J
 ## Contact
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ehab-abdelmawla"><img src="https://img.shields.io/badge/LinkedIn-ehab--abdelmawla-1A1D27?style=for-the-badge&labelColor=0B0D14&logo=linkedin&logoColor=FF7A45" alt="LinkedIn"></a>
-  <a href="https://ehababdelmawla.github.io/portofolio/"><img src="https://img.shields.io/badge/Portfolio-ehababdelmawla.github.io-1A1D27?style=for-the-badge&labelColor=0B0D14" alt="Portfolio"></a>
-  <a href="mailto:eabdo1474@gmail.com"><img src="https://img.shields.io/badge/Email-eabdo1474@gmail.com-1A1D27?style=for-the-badge&labelColor=0B0D14&logo=gmail&logoColor=FF7A45" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/ehab-abdelmawla"><img height="26" src="https://img.shields.io/badge/LinkedIn-ehab--abdelmawla-1A1D27?style=for-the-badge&labelColor=0B0D14&logo=linkedin&logoColor=FF7A45" alt="LinkedIn"></a>
+  <a href="https://ehababdelmawla.github.io/portofolio/"><img height="26" src="https://img.shields.io/badge/Portfolio-ehababdelmawla.github.io-1A1D27?style=for-the-badge&labelColor=0B0D14" alt="Portfolio"></a>
+  <a href="mailto:eabdo1474@gmail.com"><img height="26" src="https://img.shields.io/badge/Email-eabdo1474@gmail.com-1A1D27?style=for-the-badge&labelColor=0B0D14&logo=gmail&logoColor=FF7A45" alt="Email"></a>
 </p>
