@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="assets/header.svg"
+    src="assets/header.svg?v=2"
     width="100%"
     alt="Ehab Abdel Mawla, full-stack developer: Node.js, NestJS, Express, TypeScript, React, Angular, PostgreSQL"
   />
