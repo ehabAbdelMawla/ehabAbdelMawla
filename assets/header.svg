@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="210" viewBox="0 0 830 210" role="img" aria-label="Ehab Abdel Mawla, full-stack developer">
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff8a3d" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .halo { animation: drift 16s ease-in-out infinite alternate; }
+    @keyframes drift { from { transform: translate(-24px,-8px) } to { transform: translate(48px,10px) } }
+    .t { font-family: ui-sans-serif, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="0.5" y="0.5" width="829" height="209" rx="18" fill="#0b0b0c" stroke="#232326"/>
+  <circle class="halo" cx="690" cy="70" r="230" fill="url(#glow)"/>
+  <circle cx="48" cy="46" r="4" fill="#ff8a3d"/>
+  <text class="t" x="48" y="104" font-size="40" font-weight="700" fill="#f4f1ee" letter-spacing="-0.5">Ehab Abdel Mawla</text>
+  <rect x="48" y="122" width="56" height="3" rx="1.5" fill="#ff8a3d"/>
+  <text class="t" x="48" y="158" font-size="18" font-weight="600" fill="#ff8a3d">Full-Stack Developer</text>
+  <text class="t" x="48" y="186" font-size="13.5" fill="#a29d9a">Node.js · NestJS · Express · TypeScript · React · Angular · PostgreSQL</text>
+</svg>

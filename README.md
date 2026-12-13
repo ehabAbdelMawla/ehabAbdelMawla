@@ -1,7 +1,8 @@
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=30&duration=2800&pause=900&color=FF8A3D&center=true&vCenter=true&width=620&lines=Hi+%F0%9F%91%8B+I%27m+Ehab+Abdel+Mawla;Full-Stack+Developer;Node.js+%C2%B7+NestJS+%C2%B7+React+%C2%B7+Angular"
-    alt="Hi, I'm Ehab Abdel Mawla, full-stack developer"
+    src="assets/header.svg"
+    width="100%"
+    alt="Ehab Abdel Mawla, full-stack developer: Node.js, NestJS, Express, TypeScript, React, Angular, PostgreSQL"
   />
 </p>
 
@@ -12,7 +13,7 @@
 </p>
 
 <p align="center">
-  <em>Full-stack developer. I build the sign-in, the API and the data behind a product, and the screens that sit on top of it.</em>
+  Right now I'm building the SSO and session layer in front of a cloud call-centre platform, and the APIs around it.
 </p>
 
 <p align="center">
@@ -45,7 +46,7 @@
 ### 📊 Commits, stars and pull requests
 
 <p align="center">
-  <img alt="GitHub stats: stars, commits, pull requests, issues" src="https://github-readme-stats.vercel.app/api?username=ehabAbdelMawla&show_icons=true&theme=algolia&count_private=true&include_all_commits=true&hide_rank=true" />
+  <img alt="GitHub stats: stars, commits, pull requests, issues" src="https://github-readme-stats.vercel.app/api?username=ehabAbdelMawla&show_icons=true&theme=algolia&count_private=true&hide_rank=true" />
 </p>
 
 ### 📈 Most used languages
