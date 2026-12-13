@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="140" viewBox="0 0 420 140" role="img" aria-label="Portfolio">
+  <rect x="0.5" y="0.5" width="419" height="139" rx="14" fill="#0b0b0c" stroke="#232326"/>
+  <circle cx="24" cy="26" r="3" fill="#ff8a3d"/>
+  <text x="24" y="58" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17.5" font-weight="600" fill="#f4f1ee">Portfolio</text>
+  <text x="24" y="80" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#a29d9a">My site: about, skills, work and contact. Static, deployed</text>
+  <text x="24" y="97" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#a29d9a">on GitHub Pages.</text>
+  <rect x="24" y="112" width="44" height="20" rx="6" fill="#17171a" stroke="#232326"/>
+  <text x="46" y="126" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" text-anchor="middle" fill="#d9d3cd">HTML</text>
+  <rect x="76.0" y="112" width="38" height="20" rx="6" fill="#17171a" stroke="#232326"/>
+  <text x="95" y="126" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" text-anchor="middle" fill="#d9d3cd">CSS</text>
+  <rect x="121.5" y="112" width="83" height="20" rx="6" fill="#17171a" stroke="#232326"/>
+  <text x="163" y="126" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" text-anchor="middle" fill="#d9d3cd">JavaScript</text>
+</svg>
