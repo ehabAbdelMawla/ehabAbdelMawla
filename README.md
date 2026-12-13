@@ -36,14 +36,25 @@
 
 ## 📊 GitHub Statistics
 
+### 💳 Profile summary
+
 <p align="center">
   <img alt="Profile summary: contributions, public repos, joined" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ehabAbdelMawla&theme=github_dark" />
 </p>
 
+### 📊 Commits, stars and pull requests
+
 <p align="center">
-  <img height="165" alt="GitHub stats: stars, commits, pull requests, issues" src="https://github-readme-stats.vercel.app/api?username=ehabAbdelMawla&show_icons=true&theme=algolia&count_private=true&include_all_commits=true&hide_rank=true" />
-  <img height="165" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ehabAbdelMawla&layout=compact&langs_count=6&hide=Python,C,Cython,Java,TeX,Jupyter%20Notebook,Markup,HTML,CSS&theme=algolia" />
+  <img alt="GitHub stats: stars, commits, pull requests, issues" src="https://github-readme-stats.vercel.app/api?username=ehabAbdelMawla&show_icons=true&theme=algolia&count_private=true&include_all_commits=true&hide_rank=true" />
 </p>
+
+### 📈 Most used languages
+
+<p align="center">
+  <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ehabAbdelMawla&layout=compact&langs_count=6&hide=Python,C,Cython,Java,TeX,Jupyter%20Notebook,Markup,HTML,CSS,Fortran,MATLAB,CMake,Batchfile,PowerShell&card_width=577&theme=algolia" />
+</p>
+
+### ⏱ Contribution streak
 
 <p align="center">
   <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=ehabAbdelMawla&theme=dracula" />
