@@ -46,7 +46,7 @@
 ### 📊 Commits, stars and pull requests
 
 <p align="center">
-  <img alt="GitHub stats: stars, commits, pull requests, issues" src="https://github-readme-stats.vercel.app/api?username=ehabAbdelMawla&show_icons=true&theme=algolia&count_private=true&hide_rank=true" />
+  <img alt="GitHub stats: stars, commits, pull requests, issues" src="https://github-readme-stats.vercel.app/api?username=ehabAbdelMawla&show_icons=true&theme=algolia&count_private=true&hide_rank=true&card_width=577" />
 </p>
 
 ### 📈 Most used languages
