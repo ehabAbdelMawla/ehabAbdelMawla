@@ -31,8 +31,8 @@ Day to day that's Node.js, NestJS and TypeScript with PostgreSQL, and Angular or
 <img src="https://img.shields.io/badge/03-GitHub-14161C?style=flat-square&labelColor=FF8A3D" alt="03 GitHub" height="22">
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ehabAbdelMawla&show_icons=true&include_all_commits=true&count_private=false&bg_color=07080B&title_color=FF8A3D&text_color=B7BCC7&icon_color=FF8A3D&border_color=1F222A&hide_rank=true&card_width=420" alt="Ehab's GitHub stats: stars, commits, pull requests">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ehabAbdelMawla&layout=compact&hide=C,Cython,Java,TeX,Jupyter%20Notebook,Python,HTML,CSS,SCSS,Shell,Fortran,MATLAB,Mako,Makefile,Batchfile,PowerShell&langs_count=4&bg_color=07080B&title_color=FF8A3D&text_color=B7BCC7&border_color=1F222A&card_width=380" alt="Most used languages: JavaScript, TypeScript">
+  <img width="355" src="https://github-readme-stats.vercel.app/api?username=ehabAbdelMawla&show_icons=true&count_private=false&bg_color=07080B&title_color=FF8A3D&text_color=B7BCC7&icon_color=FF8A3D&border_color=1F222A&hide_rank=true&card_width=420" alt="Ehab's GitHub stats: stars, commits, pull requests">
+  <img width="447" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ehabAbdelMawla&layout=compact&hide=C,Cython,Java,TeX,Jupyter%20Notebook,Python,HTML,CSS,SCSS,Shell,Fortran,MATLAB,Mako,Makefile,Batchfile,PowerShell&langs_count=3&bg_color=07080B&title_color=FF8A3D&text_color=B7BCC7&border_color=1F222A&card_width=380" alt="Most used languages: JavaScript, TypeScript">
 </p>
 
 <p align="center">
