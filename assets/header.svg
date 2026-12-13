@@ -13,6 +13,11 @@
   <rect x="0.5" y="0.5" width="829" height="209" rx="18" fill="#0b0b0c" stroke="#232326"/>
   <circle class="halo" cx="690" cy="70" r="230" fill="url(#glow)"/>
   <circle cx="48" cy="46" r="4" fill="#ff8a3d"/>
+  <g>
+    <rect x="656" y="34" width="126" height="30" rx="15" fill="#15151a" stroke="#2b2b30"/>
+    <circle cx="674" cy="49" r="3.5" fill="#3ddc84"/>
+    <text class="t" x="686" y="54" font-size="12" fill="#d9d3cd">Open to work</text>
+  </g>
   <text class="t" x="48" y="104" font-size="40" font-weight="700" fill="#f4f1ee" letter-spacing="-0.5">Ehab Abdel Mawla</text>
   <rect x="48" y="122" width="56" height="3" rx="1.5" fill="#ff8a3d"/>
   <text class="t" x="48" y="158" font-size="18" font-weight="600" fill="#ff8a3d">Full-Stack Developer</text>
