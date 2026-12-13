@@ -17,7 +17,7 @@ On a cloud call-center platform I built the SSO layer in front of the product: J
 ## GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ehabAbdelMawla&show_icons=true&hide=issues&count_private=false&bg_color=0B0D14&title_color=FF7A45&text_color=C6C0B7&icon_color=FF7A45&border_color=23262F&hide_rank=true&card_width=500" alt="Ehab Abdel Mawla's GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api?username=ehabAbdelMawla&show_icons=true&hide=issues&count_private=false&bg_color=0B0D12&title_color=FF8A3D&text_color=B7BCC7&icon_color=FF8A3D&border_color=1F222A&hide_rank=true&card_width=500" alt="Ehab Abdel Mawla's GitHub stats">
 </p>
 
 ## Selected projects
@@ -30,7 +30,7 @@ On a cloud call-center platform I built the SSO layer in front of the product: J
 ## Contact
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ehab-abdelmawla"><img height="26" src="https://img.shields.io/badge/LinkedIn-ehab--abdelmawla-1A1D27?style=for-the-badge&labelColor=0B0D14&logo=linkedin&logoColor=FF7A45" alt="LinkedIn"></a>
-  <a href="https://ehababdelmawla.github.io/portofolio/"><img height="26" src="https://img.shields.io/badge/Portfolio-ehababdelmawla.github.io-1A1D27?style=for-the-badge&labelColor=0B0D14" alt="Portfolio"></a>
-  <a href="mailto:eabdo1474@gmail.com"><img height="26" src="https://img.shields.io/badge/Email-eabdo1474@gmail.com-1A1D27?style=for-the-badge&labelColor=0B0D14&logo=gmail&logoColor=FF7A45" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/ehab-abdelmawla"><img height="26" src="https://img.shields.io/badge/LinkedIn-ehab--abdelmawla-14161C?style=for-the-badge&labelColor=0B0D12&logo=linkedin&logoColor=FF8A3D" alt="LinkedIn"></a>
+  <a href="https://ehababdelmawla.github.io/portofolio/"><img height="26" src="https://img.shields.io/badge/Portfolio-ehababdelmawla.github.io-14161C?style=for-the-badge&labelColor=0B0D12" alt="Portfolio"></a>
+  <a href="mailto:eabdo1474@gmail.com"><img height="26" src="https://img.shields.io/badge/Email-eabdo1474@gmail.com-14161C?style=for-the-badge&labelColor=0B0D12&logo=gmail&logoColor=FF8A3D" alt="Email"></a>
 </p>
