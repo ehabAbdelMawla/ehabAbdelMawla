@@ -17,8 +17,7 @@ On a cloud call-center platform I built the SSO layer in front of the product: J
 ## GitHub
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ehabAbdelMawla&show_icons=true&hide=issues&count_private=false&bg_color=0B0D14&title_color=FF7A45&text_color=C6C0B7&icon_color=FF7A45&border_color=23262F&hide_rank=true" alt="Ehab Abdel Mawla's GitHub stats">
-  <img height="160" src="https://streak-stats.demolab.com?user=ehabAbdelMawla&background=0B0D14&border=23262F&stroke=23262F&ring=FF7A45&fire=FF7A45&currStreakNum=F4F1EA&currStreakLabel=FF7A45&sideNums=F4F1EA&sideLabels=C6C0B7&dates=9A938B&hide_longest_streak=true" alt="Contribution streak">
+  <img src="https://github-readme-stats.vercel.app/api?username=ehabAbdelMawla&show_icons=true&hide=issues&count_private=false&bg_color=0B0D14&title_color=FF7A45&text_color=C6C0B7&icon_color=FF7A45&border_color=23262F&hide_rank=true&card_width=500" alt="Ehab Abdel Mawla's GitHub stats">
 </p>
 
 ## Selected projects
